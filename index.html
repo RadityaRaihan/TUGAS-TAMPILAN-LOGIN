@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form class="login-box" onsubmit="return handleLogin(event)">
+            <h2>Login</h2>
+            
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+
+            <a href="#" class="forgot">Forgot password?</a>
+
+            <button type="submit" class="btn">Login</button>
+
+            <p class="signup-text">Don’t have an account? <a href="#">Sign up</a></p>
+            
+            <div class="divider">OR</div>
+
+            <button type="button" class="btn social fb">Login with Facebook</button>
+            <button type="button" class="btn social google">Login with Google</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
